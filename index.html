@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f8ff">
+<meta name="description" content="Naim Ahmad is a founder and hardware and cloud systems developer in Baku. Explore Idare.az, ZekInk, Güvənli Yol, and his competition results.">
+<title>Naim Ahmad — Portfolio</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #171a2b;
+  --muted: #494e65;
+  --paper: #f6f8ff;
+  --white: #fff;
+  --blue: #283eb8;
+  --line: #d7dcee;
+  --lime: #dfff80;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, dl, dd { margin: 0; }
+a { color: var(--blue); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .15em; }
+a:focus-visible { outline: .18rem solid currentColor; outline-offset: .3rem; }
+.wrap { width: min(71rem, calc(100% - 3rem)); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: 1rem; padding: .5rem 1rem; background: var(--white); z-index: 2; }
+.skip:not(:focus) { clip-path: inset(50%); }
+.site-nav, .site-nav ul, .foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.75rem;
+  flex-wrap: wrap;
+}
+.site-nav { min-height: 5rem; border-bottom: 1px solid var(--line); padding-block: .85rem; }
+.site-nav ul { list-style: none; padding: 0; }
+.site-nav a { color: var(--ink); font-size: .95rem; }
+.site-nav .brand { font-weight: 800; font-size: 1.125rem; text-decoration: none; letter-spacing: -.04em; }
+.hero { display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: clamp(2rem, 6vw, 5rem); padding-block: clamp(3.5rem, 9vw, 7.5rem); }
+.label { color: var(--blue); font-size: .875rem; font-weight: 700; letter-spacing: .045em; }
+h1, h2, h3 { line-height: 1.08; letter-spacing: -.05em; }
+h1 { margin-block: .6rem 1rem; font-size: clamp(3.5rem, 9vw, 8rem); font-weight: 800; }
+.hero-role { font-size: clamp(1.2rem, 3vw, 1.65rem); font-weight: 650; line-height: 1.3; }
+.lead { margin-block: 1rem 1.75rem; color: var(--muted); max-width: 43ch; }
+.button { display: inline-block; padding: .6rem 1rem; border-radius: .45rem; background: var(--blue); color: var(--white); font-weight: 650; text-decoration: none; }
+.button:hover { background: #172884; text-decoration: underline; }
+.art {
+  aspect-ratio: 1.16;
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 1.1rem;
+  background-color: #2536a3;
+  background-image: radial-gradient(#9aa7ff70 1px, transparent 1px), radial-gradient(ellipse at 80% 20%, #5164db, transparent 75%);
+  background-size: 17px 17px, 100% 100%;
+}
+.art::before, .art::after {
+  content: "";
+  position: absolute;
+  inset: 14% 8%;
+  border: 1px solid #bec8ff85;
+  border-radius: 50%;
+  transform: rotate(-26deg);
+  z-index: -1;
+}
+.art::after { transform: rotate(26deg); }
+.monogram {
+  display: grid;
+  place-items: center;
+  width: 42%;
+  aspect-ratio: 1;
+  border-radius: 22%;
+  background: var(--lime);
+  box-shadow: 0 1rem 3rem #0b124b75;
+  color: #18265e;
+  font-size: clamp(2.6rem, 6.4vw, 6rem);
+  font-weight: 850;
+  letter-spacing: -.09em;
+  padding-inline-end: .09em;
+}
+.node { position: absolute; width: .65rem; aspect-ratio: 1; border-radius: 50%; background: var(--lime); }
+.node:first-of-type { top: 23%; right: 19%; }
+.node:last-of-type { bottom: 21%; left: 21%; }
+.section { padding-block: clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--line); }
+h2 { margin-bottom: 1.7rem; font-size: clamp(2.2rem, 5vw, 3.75rem); }
+h3 { font-size: 1.55rem; }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.project { padding: clamp(1.35rem, 3vw, 2.25rem); border: 1px solid var(--line); border-radius: .9rem; background: var(--white); display: flex; flex-direction: column; align-items: flex-start; }
+.project h3 { font-size: clamp(2rem, 4vw, 3rem); margin-block: .6rem .85rem; color: var(--ink); }
+.project p:not(.label) { color: var(--muted); max-width: 56ch; }
+.project a { margin-top: 1.1rem; font-weight: 650; }
+.project.featured { background: #e6ecff; }
+.project.wide { grid-column: 1 / -1; }
+.split { display: grid; grid-template-columns: 1.3fr .7fr; gap: clamp(2.5rem, 6vw, 5rem); }
+.record { list-style: none; padding: 0; }
+.record li { padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.record h3 { margin-bottom: .3rem; }
+.record p, .record time { color: var(--muted); }
+.record time { font-size: .9rem; }
+.side h2 { font-size: clamp(1.8rem, 4vw, 2.55rem); }
+.side h3 { font-size: 1.2rem; line-height: 1.3; letter-spacing: -.025em; }
+.side .skills { margin-top: 2.1rem; margin-bottom: .75rem; }
+dt { font-weight: 700; }
+dd { color: var(--muted); margin-bottom: .8rem; }
+.contact { background: #202f91; color: var(--white); border-radius: 1rem; padding: clamp(1.5rem, 5vw, 3rem); margin-bottom: 2.25rem; }
+.contact h2 { margin-bottom: .6rem; }
+.contact p { margin-bottom: 1.2rem; }
+.contact .button { background: var(--lime); color: #18265e; }
+.foot { padding-bottom: 1.5rem; color: var(--muted); font-size: .9rem; }
+@media (max-width: 48rem) {
+  .hero, .split { grid-template-columns: 1fr; }
+  .art { max-width: 32rem; width: 100%; aspect-ratio: 1.55; }
+  .monogram { width: 32%; }
+}
+@media (max-width: 34rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .site-nav, .site-nav ul { column-gap: 1rem; }
+  .projects { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="#main">Naim Ahmad</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#recognition">Recognition</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <p class="label">Baku, Azerbaijan</p>
+      <h1 id="name">Naim Ahmad</h1>
+      <p class="hero-role">Founder and hardware &amp; cloud systems developer</p>
+      <p class="lead">I build tools for classrooms and restaurants, from an ESP32 smart pen for independent study to a cloud platform that helps hospitality teams run their day.</p>
+      <a class="button" href="#projects">Explore my projects</a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <span class="node"></span><div class="monogram">NA</div><span class="node"></span>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <div class="projects">
+      <article class="project featured">
+        <p class="label">Co-founder · Hospitality software</p>
+        <h3>Idare.az</h3>
+        <p>A management platform for restaurants, cafés, and banquet halls. It brings QR ordering, mobile point of sale, kitchen displays, recipe-based inventory, and daily financial reporting into one system.</p>
+        <a href="https://idare.az/">Visit Idare.az</a>
+      </article>
+      <article class="project">
+        <p class="label">Founder &amp; CEO · Educational hardware</p>
+        <h3>ZekInk</h3>
+        <p>A smart pen for independent home study. An ESP32, custom PCB, motion and pressure sensors, and a 3D-printed enclosure connect handwritten work to AI-guided support and give parents insight into study sessions.</p>
+        <a href="#scientists-of-tomorrow">See the national competition result</a>
+      </article>
+      <article class="project wide">
+        <p class="label">In development · Cybersecurity education</p>
+        <h3 lang="az">Güvənli Yol</h3>
+        <p>A learning platform for school students to practise safe online habits and learn cybersecurity fundamentals through interactive lessons and practical exercises.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="section split" id="recognition">
+    <section aria-labelledby="recognition-title">
+      <h2 id="recognition-title">Recognition</h2>
+      <ul class="record">
+        <li>
+          <h3>TechBrains 2026 speaker lineup</h3>
+          <p>Selected for the entrepreneurship track with “Build the Market Before You Build the Product,” a talk on customer discovery and market validation.</p>
+          <time datetime="2026-11">November 2026</time> · <a href="https://www.linkedin.com/posts/naim-ahmad-868600356_activity-7528787368317890560-5U5y">Speaker announcement</a>
+        </li>
+        <li>
+          <h3>1st place, RobotChallenge Azerbaijan</h3>
+          <p>Freestyle category at the national robotics competition in Baku.</p>
+          <time datetime="2026-06">June 2026</time>
+        </li>
+        <li id="scientists-of-tomorrow">
+          <h3>2nd place, <span lang="az">Sabahın alimləri</span></h3>
+          <p>ZekInk placed second in Computer Science at Azerbaijan’s 15th national Scientists of Tomorrow project competition.</p>
+          <time datetime="2026-03">March 2026</time>
+        </li>
+        <li>
+          <h3>2nd place, National Inter-School Hackathon</h3>
+          <p>Organized by Rəqəmsal Bacarıqlar.</p>
+          <time datetime="2025-12">December 2025</time>
+        </li>
+      </ul>
+    </section>
+    <section class="side" aria-labelledby="credentials-title">
+      <h2 id="credentials-title">Credentials</h2>
+      <ul class="record">
+        <li>
+          <h3><a href="https://www.coursera.org/account/accomplishments/records/SUPLTRB4KNND">Cybersecurity Essentials</a></h3>
+          <p>IBM · July 2025</p>
+        </li>
+        <li>
+          <h3><a href="https://www.coursera.org/account/accomplishments/records/DCCF07CZ346H">Introduction to Cybersecurity Tools &amp; Cyberattacks</a></h3>
+          <p>IBM · July 2025</p>
+        </li>
+      </ul>
+      <h2 class="skills">Technical skills</h2>
+      <dl>
+        <dt>Embedded hardware</dt>
+        <dd>ESP32, PCB design, sensors, and 3D-printed enclosures</dd>
+        <dt>Cloud and software</dt>
+        <dd>Google Cloud, Firebase, cloud databases, and full-stack SaaS</dd>
+      </dl>
+    </section>
+  </div>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Let’s connect</h2>
+    <p>For questions about my projects or working together, reach out on LinkedIn.</p>
+    <a class="button" href="https://www.linkedin.com/in/naim-ahmad-868600356/">Connect on LinkedIn</a>
+  </section>
+</main>
+<footer class="wrap foot"><span>Naim Ahmad</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
