@@ -196,6 +196,10 @@ dd { margin-top: .25rem; }
 .record p:not(.when), .credential p { color: var(--muted); }
 .record a, .credential a { color: var(--blue-dark); }
 .record-links { display: flex; flex-wrap: wrap; gap: .25rem .95rem; margin-top: .4rem; font-size: .92rem; }
+.record-entry { display: grid; grid-template-columns: minmax(0, 1fr) clamp(5rem, 15vw, 8.5rem); gap: .75rem 1rem; align-items: start; }
+.record-media { display: grid; justify-items: center; gap: .25rem; font-size: .84rem; text-align: center; }
+.record-media img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; padding: .3rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.record-affiliation { margin-top: .35rem; font-size: .92rem; }
 .recognition-label { font: 400 2rem/1.12 var(--serif); letter-spacing: -.055em; margin: 0 0 .75rem; }
 .notebook {
   background: #eeefe3;
@@ -491,37 +495,69 @@ dd { margin-top: .25rem; }
             <time class="kicker" datetime="2026-11">NOV 2026</time>
             <h4>TechBrains 2026 speaker lineup</h4>
             <p>Selected for the entrepreneurship track with “Build the Market Before You Build the Product,” a talk on customer discovery and market validation.</p>
+            <p class="record-affiliation">Organized by GOUP Baku Tech Community and co-hosted by the CNCF Baku Chapter.</p>
             <a href="https://www.linkedin.com/posts/naim-ahmad-868600356_activity-7528787368317890560-5U5y">Speaker announcement</a>
           </li>
-          <li>
-            <time class="kicker" datetime="2026">2026</time>
-            <h4>2nd place, Robot Challenge China</h4>
-            <p>Represented Azerbaijan and placed second internationally in the Senior category.</p>
-            <div class="record-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601581976395776/">Result on LinkedIn</a></div>
-          </li>
-          <li>
-            <time class="kicker" datetime="2026-06">JUN 2026</time>
-            <h4>1st place, RobotChallenge Azerbaijan</h4>
-            <p>Freestyle category at the national robotics competition in Baku on June 13–14.</p>
-            <div class="record-links"><a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Honor/527400484/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">RobotChallenge certificate</a></div>
-          </li>
-          <li id="zekink-result">
-            <time class="kicker" datetime="2026-03">MAR 2026</time>
-            <h4>2nd place, <span lang="az">Sabahın alimləri</span></h4>
-            <p>ZekInk placed second in Computer Science at Azerbaijan’s 15th national Scientists of Tomorrow competition.</p>
-            <div class="record-links">
-              <a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Honor/527066848/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">Competition certificate</a>
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601131138908160/">ATV News feature</a>
+          <li class="record-entry">
+            <div>
+              <time class="kicker" datetime="2026-08">AUG 2026</time>
+              <h4>2nd place, RobotChallenge international final</h4>
+              <p>Represented Azerbaijan and placed second in the Senior category in Beijing, China.</p>
+              <p class="record-affiliation">Participation supported by the Ministry of Youth and Sports of the Republic of Azerbaijan.</p>
+              <div class="record-links">
+                <a href="https://robotchallenge.org.cn/">Event website</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601581976395776/">Result on LinkedIn</a>
+              </div>
             </div>
+            <a class="record-media" href="gallery-china-award.webp" aria-label="Enlarge the RobotChallenge international final award photo">
+              <img src="gallery-china-award.webp" width="1080" height="1143" alt="" loading="lazy">
+              <span>Award photo</span>
+            </a>
           </li>
-          <li>
-            <time class="kicker" datetime="2025-12">DEC 2025</time>
-            <h4>2nd place, National Inter-School Hackathon</h4>
-            <p>My team placed second with a project about mountain tourism in Azerbaijan. Organized by Rəqəmsal Bacarıqlar.</p>
-            <div class="record-links">
-              <a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Certifications/435479352/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">Hackathon certificate</a>
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504599628806324224/">Result on LinkedIn</a>
+          <li class="record-entry">
+            <div>
+              <time class="kicker" datetime="2026-06">JUN 2026</time>
+              <h4>1st place, RobotChallenge Azerbaijan</h4>
+              <p>Freestyle category at the national robotics competition in Baku on June 13–14.</p>
+              <p class="record-affiliation">Supported by the Ministry of Youth and Sports of the Republic of Azerbaijan and Azercell.</p>
+              <div class="record-links"><a href="https://www.mys.gov.az/az/xeberler/robotchallenge-azerbaijan-2026nin-qalibleri-mueyyenlesib">Official results</a></div>
             </div>
+            <a class="record-media" href="gallery-robotchallenge-azerbaijan.webp" aria-label="Enlarge the RobotChallenge Azerbaijan certificate">
+              <img src="gallery-robotchallenge-azerbaijan.webp" width="868" height="1280" alt="" loading="lazy">
+              <span>Certificate</span>
+            </a>
+          </li>
+          <li class="record-entry" id="zekink-result">
+            <div>
+              <time class="kicker" datetime="2026-03">MAR 2026</time>
+              <h4>2nd place, <span lang="az">Sabahın alimləri</span></h4>
+              <p>ZekInk placed second in Computer Science at Azerbaijan’s 15th national Scientists of Tomorrow competition.</p>
+              <p class="record-affiliation">Organized by the Ministry of Science and Education of the Republic of Azerbaijan and its partners.</p>
+              <div class="record-links">
+                <a href="https://edu.gov.az/az/news-and-updates/22887-1">Official announcement</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601131138908160/">ATV News feature</a>
+              </div>
+            </div>
+            <a class="record-media" href="gallery-scientists-of-tomorrow.webp" aria-label="Enlarge the Sabahın alimləri certificate">
+              <img src="gallery-scientists-of-tomorrow.webp" width="1280" height="892" alt="" loading="lazy">
+              <span>Certificate</span>
+            </a>
+          </li>
+          <li class="record-entry">
+            <div>
+              <time class="kicker" datetime="2025-12">DEC 2025</time>
+              <h4>2nd place, National Inter-School Hackathon</h4>
+              <p>My team placed second with a project about mountain tourism in Azerbaijan.</p>
+              <p class="record-affiliation">Organized by Alqoritmika, the international programming and mathematics school, with support from the Ministry of Science and Education of the Republic of Azerbaijan.</p>
+              <div class="record-links">
+                <a href="https://edu.gov.az/az/news-and-updates/22623-1">Official announcement</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504599628806324224/">Result on LinkedIn</a>
+              </div>
+            </div>
+            <a class="record-media" href="gallery-hackathon-certificate.webp" aria-label="Enlarge the National Inter-School Hackathon certificate">
+              <img src="gallery-hackathon-certificate.webp" width="1280" height="886" alt="" loading="lazy">
+              <span>Certificate</span>
+            </a>
           </li>
           <li>
             <h4>2nd place, World Robotics Olympiad national final</h4>
@@ -573,7 +609,7 @@ dd { margin-top: .25rem; }
           <a href="gallery-hackathon-certificate.webp" aria-label="Enlarge National Inter-School Hackathon">
             <img src="gallery-hackathon-certificate.webp" width="1280" height="886" alt="" loading="lazy" decoding="async">
           </a>
-          <figcaption><strong>National Inter-School Hackathon</strong><span>2nd place · Rəqəmsal Bacarıqlar</span></figcaption>
+          <figcaption><strong>National Inter-School Hackathon</strong><span>2nd place · Alqoritmika</span></figcaption>
         </figure>
         <figure class="gallery-card" id="photo-cybersecurity-essentials">
           <a href="gallery-cybersecurity-essentials.webp" aria-label="Enlarge Cybersecurity Essentials">
@@ -710,12 +746,14 @@ dd { margin-top: .25rem; }
     next.disabled = index === galleryLinks.length - 1;
   }
 
-  gallery.addEventListener('click', (event) => {
-    const link = event.target.closest('.gallery-card a');
+  document.querySelector('main').addEventListener('click', (event) => {
+    const link = event.target.closest('.gallery-card a, .record-media');
     if (!link || !viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const index = galleryLinks.findIndex((imageLink) => imageLink.href === link.href);
+    if (index < 0) return;
     event.preventDefault();
     opener = link;
-    showGalleryImage(galleryLinks.indexOf(link));
+    showGalleryImage(index);
     viewer.showModal();
   });
   previous.addEventListener('click', () => showGalleryImage(currentImage - 1));
