@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f5ef">
-<meta name="description" content="Naim Ahmad is the co-founder of Idare.az and founder and CEO of ZekInk. Explore his ventures, engineering projects, talks, and awards.">
+<meta name="description" content="Naim Ahmad is the co-founder of idare.az and founder and CEO of ZekInk. Explore his ventures, engineering projects, talks, and awards.">
 <meta property="og:title" content="Naim Ahmad | Founder &amp; Developer">
-<meta property="og:description" content="Co-founder of Idare.az. Founder &amp; CEO of ZekInk. Building across hardware and cloud software in Baku.">
+<meta property="og:description" content="Co-founder of idare.az. Founder &amp; CEO of ZekInk. Building across hardware and cloud software in Baku.">
 <meta property="og:image" content="https://naprogram.github.io/naim-ahmad.jpg">
 <meta property="og:url" content="https://naprogram.github.io/">
 <title>Naim Ahmad | Founder &amp; Developer</title>
@@ -118,32 +118,54 @@ h2 {
 .section-head p { color: var(--muted); }
 .ventures { display: grid; gap: clamp(1rem, 3vw, 2rem); }
 .venture {
+  --brand-ink: #4c1d95;
+  --brand-action: #6d28d9;
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
   border: 1px solid var(--line);
+  border-radius: 1rem;
+  overflow: hidden;
   background: var(--white);
 }
+.venture--zekink { --brand-ink: #075985; --brand-action: #0369a1; }
 .venture-body, .venture-media { padding: clamp(1.2rem, 3.75vw, 2.65rem); }
 .venture-body h3 { font: 400 clamp(2.75rem, 6vw, 4.5rem)/1 var(--serif); letter-spacing: -.07em; margin: .6rem 0 .9rem; }
-.venture-body .kicker { color: var(--blue-dark); }
+.venture-body .kicker, .venture-body .text-link { color: var(--brand-ink); }
+.venture-body .button { background: var(--brand-action); border-radius: .5rem; }
+.venture-body .button:hover { background: var(--brand-ink); }
+.idare-wordmark { display: flex; align-items: center; gap: .65rem; }
+.venture-body .idare-wordmark { font-family: var(--sans); font-weight: 760; }
+.idare-wordmark img { width: clamp(2.2rem, 4.5vw, 3.4rem); height: auto; flex: none; }
+.idare-wordmark b { color: #6d28d9; }
 .venture-body p:not(.kicker) { color: var(--muted); }
 .venture-body p + p { margin-top: .6rem; }
 .venture-body strong { color: var(--ink); }
 .venture-body .actions { margin-top: 1.2rem; }
-.venture-body .text-link { color: var(--blue-dark); }
 .venture-media { display: grid; align-content: center; gap: .85rem; }
 .workflow {
-  background: #202ea4;
-  background-image: radial-gradient(ellipse at 85% 0%, #445bdc, transparent 75%);
-  color: white;
+  background: #efeaf8;
+  background-image: radial-gradient(ellipse at 85% 0%, #e3dbf3, transparent 75%);
+  color: #30145a;
 }
-.workflow h4, .footage h4 { font-size: 1rem; margin: 0; }
+.workflow h4 { font-size: 1rem; margin: 0; }
 .workflow ol { margin: 0; padding: 0; display: grid; gap: .5rem; list-style: none; }
-.workflow li { display: grid; grid-template-columns: minmax(6rem, .8fr) 1.2fr; gap: .4rem .75rem; padding: .7rem .85rem; border: 1px solid #a7b1ff84; background: #141e6f80; }
-.workflow li span { color: #eff1ff; font-size: .91rem; }
-.footage { background: var(--lime); color: #27351b; }
-.footage iframe { display: block; width: 100%; aspect-ratio: 4 / 3; min-height: 14rem; border: 0; background: #20251c; }
-.footage .text-link { width: fit-content; }
+.workflow li { display: grid; grid-template-columns: minmax(6rem, .8fr) 1.2fr; gap: .4rem .75rem; padding: .7rem .85rem; border: 1px solid #d9caee; border-radius: .55rem; background: #faf8ff; }
+.workflow li span { color: #5f526e; font-size: .91rem; }
+.product-view {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  background: radial-gradient(ellipse at 75% 40%, #d2efff 0%, transparent 58%), #f0f9ff;
+  color: #0f172a;
+}
+.product-view figcaption { grid-column: 1 / -1; color: #3d596a; font-size: .875rem; border-top: 1px solid #c9dfed; padding-top: .65rem; }
+.product-brand { display: grid; justify-items: start; gap: .7rem; }
+.product-brand img { width: min(100%, 8.5rem); height: auto; border-radius: .7rem; }
+.product-brand ul { display: grid; gap: .2rem; font-size: .92rem; font-weight: 650; }
+.product-pen { display: block; height: clamp(11rem, 21vw, 15rem); width: auto; max-width: 100%; object-fit: contain; padding-inline: 1rem; }
+.footage { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .65rem; }
+.footage summary { width: fit-content; color: var(--brand-ink); font-weight: 700; cursor: pointer; padding-block: .35rem; }
+.footage summary:focus-visible { outline: .15rem solid currentColor; outline-offset: .3rem; }
+.footage iframe { display: block; margin-block: .55rem; width: 100%; aspect-ratio: 4 / 3; min-height: 14rem; border: 0; background: #20251c; }
 .project-strip {
   display: grid;
   grid-template-columns: minmax(11rem, .65fr) 1.35fr;
@@ -236,7 +258,7 @@ dd { margin-top: .25rem; }
     <div>
       <p class="kicker">BAKU, AZERBAIJAN</p>
       <h1 id="name"><span>Naim</span> <span>Ahmad</span></h1>
-      <p class="hero-role">Co-founder at <a href="#idare">Idare.az</a>.<br>Founder &amp; CEO at <a href="#zekink">ZekInk</a>.</p>
+      <p class="hero-role">Co-founder at <a href="#idare">idare.az</a>.<br>Founder &amp; CEO at <a href="#zekink">ZekInk</a>.</p>
       <p class="intro">I build cloud software for hospitality teams and prototype hardware that helps students learn.</p>
       <div class="actions">
         <a class="button" href="#ventures">Explore my ventures</a>
@@ -252,21 +274,21 @@ dd { margin-top: .25rem; }
   <section class="section" id="ventures" aria-labelledby="ventures-title">
     <header class="section-head">
       <h2 id="ventures-title">My ventures</h2>
-      <p>Try a restaurant order in Idare.az and see ZekInk’s smart pen demo on ATV News.</p>
+      <p>Try a restaurant order in idare.az and see ZekInk’s smart pen demo on ATV News.</p>
     </header>
     <div class="ventures">
       <article class="venture" id="idare">
         <div class="venture-body">
           <p class="kicker">CO-FOUNDER</p>
-          <h3>Idare.az</h3>
-          <p><strong>From table order to kitchen ticket.</strong> I co-founded Idare.az to give hospitality teams one place to run service. A table’s QR order goes to the kitchen display, the waiter sees when it’s ready, and the sale updates inventory and the daily report.</p>
+          <h3 class="idare-wordmark"><img src="idare-mark.svg" width="32" height="32" alt=""><span>idare<b>.az</b></span></h3>
+          <p><strong>From table order to kitchen ticket.</strong> I co-founded idare.az to give hospitality teams one place to run service. A table’s QR order goes to the kitchen display, the waiter sees when it’s ready, and the sale updates inventory and the daily report.</p>
           <div class="actions">
             <a class="button" href="https://idare.az/en#demo">Try the live demo</a>
             <a class="text-link" href="https://idare.az/obraz">See a real café menu</a>
           </div>
         </div>
         <section class="venture-media workflow" aria-labelledby="workflow-title">
-          <h4 id="workflow-title">How an order moves through Idare.az</h4>
+          <h4 id="workflow-title">How an order moves through idare.az</h4>
           <ol role="list">
             <li><strong>Table 4</strong><span>Guest scans the QR code and orders.</span></li>
             <li><strong>Kitchen display</strong><span>Staff gets the ticket and marks it ready.</span></li>
@@ -275,21 +297,34 @@ dd { margin-top: .25rem; }
           </ol>
         </section>
       </article>
-      <article class="venture" id="zekink">
+      <article class="venture venture--zekink" id="zekink">
         <div class="venture-body">
           <p class="kicker">FOUNDER &amp; CEO</p>
           <h3>ZekInk</h3>
           <p><strong>A smart pen for studying on paper.</strong> I lead development of an ESP32 prototype with a custom circuit board, motion and pressure sensors, and a 3D-printed enclosure.</p>
           <p>The project pairs the pen with an AI tutor that gives step-by-step hints when a student gets stuck.</p>
           <div class="actions">
+            <a class="button" href="https://www.zekink.org/">Explore ZekInk</a>
             <a class="text-link" href="#zekink-result">2nd place in Computer Science</a>
           </div>
+          <details class="footage">
+            <summary>Watch the ATV News feature</summary>
+            <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7504601075598135296?compact=1" title="ATV News video featuring Naim Ahmad and ZekInk" loading="lazy" allowfullscreen></iframe>
+            <a class="text-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7504601131138908160/">Open the video on LinkedIn</a>
+          </details>
         </div>
-        <section class="venture-media footage" aria-labelledby="footage-title">
-          <h4 id="footage-title">ZekInk on ATV News Azerbaijan</h4>
-          <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7504601075598135296?compact=1" title="ATV News video featuring Naim Ahmad and ZekInk" loading="lazy" allowfullscreen></iframe>
-          <a class="text-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7504601131138908160/">Open the video on LinkedIn</a>
-        </section>
+        <figure class="venture-media product-view">
+          <div class="product-brand">
+            <img src="zekink-logo.webp" width="340" height="325" alt="ZekInk logo" loading="lazy">
+            <ul aria-label="Prototype components">
+              <li>ESP32 microcontroller</li>
+              <li>Motion and pressure sensors</li>
+              <li>3D-printed enclosure</li>
+            </ul>
+          </div>
+          <img class="product-pen" src="zekink-pen.webp" width="97" height="450" alt="ZekInk pen with a white body and Azerbaijani flag bands" loading="lazy">
+          <figcaption>Smart pen image from ZekInk’s product site</figcaption>
+        </figure>
       </article>
     </div>
     <article class="project-strip">
