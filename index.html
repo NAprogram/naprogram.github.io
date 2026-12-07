@@ -191,10 +191,12 @@ dd { margin-top: .25rem; }
 .skill-group li { max-width: 100%; overflow-wrap: anywhere; padding: .25rem .55rem; background: #eeefe4; color: #323829; font-size: .875rem; }
 .recognition { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 2rem clamp(2rem, 6vw, 5rem); }
 .record li { border-top: 1px solid var(--line); padding-block: 1rem 1.05rem; }
-.record h3 { font-size: 1.2rem; font-weight: 750; line-height: 1.3; margin-block: .2rem .3rem; letter-spacing: -.025em; }
+.record h4 { font-size: 1.2rem; font-weight: 750; line-height: 1.3; margin-block: .2rem .3rem; letter-spacing: -.025em; }
 .record time, .record .when { color: var(--blue-dark); }
 .record p:not(.when), .credential p { color: var(--muted); }
 .record a, .credential a { color: var(--blue-dark); }
+.record-links { display: flex; flex-wrap: wrap; gap: .25rem .95rem; margin-top: .4rem; font-size: .92rem; }
+.recognition-label { font: 400 2rem/1.12 var(--serif); letter-spacing: -.055em; margin: 0 0 .75rem; }
 .notebook {
   background: #eeefe3;
   border: 1px solid var(--line);
@@ -334,6 +336,13 @@ dd { margin-top: .25rem; }
       </div>
       <p>I’m building a learning platform where school students can practise safe online habits through interactive cybersecurity lessons and exercises.</p>
     </article>
+    <article class="project-strip" id="vast">
+      <div>
+        <p class="kicker">PYTHON · CYBERSECURITY</p>
+        <h3>VAST</h3>
+      </div>
+      <p>Vulnerability Assessment Security Tool is a Python project for authorized web application security reviews. It flags issues such as missing security headers and insecure cookie settings and summarizes findings in a report.</p>
+    </article>
   </section>
 
   <section class="section story" id="about" aria-labelledby="about-title">
@@ -453,34 +462,68 @@ dd { margin-top: .25rem; }
       <h2 id="recognition-title">Recognition</h2>
     </header>
     <div class="recognition">
-      <ul class="record">
-        <li>
-          <time class="kicker" datetime="2026-11">NOV 2026</time>
-          <h3>TechBrains 2026 speaker lineup</h3>
-          <p>Selected for the entrepreneurship track with “Build the Market Before You Build the Product,” a talk on customer discovery and market validation.</p>
-          <a href="https://www.linkedin.com/posts/naim-ahmad-868600356_activity-7528787368317890560-5U5y">Speaker announcement</a>
-        </li>
-        <li>
-          <time class="kicker" datetime="2026-06">JUN 2026</time>
-          <h3>1st place, RobotChallenge Azerbaijan</h3>
-          <p>Freestyle category at the national robotics competition in Baku.</p>
-        </li>
-        <li id="zekink-result">
-          <time class="kicker" datetime="2026-03">MAR 2026</time>
-          <h3>2nd place, <span lang="az">Sabahın alimləri</span></h3>
-          <p>ZekInk placed second in Computer Science at Azerbaijan’s 15th national Scientists of Tomorrow competition.</p>
-        </li>
-        <li>
-          <time class="kicker" datetime="2025-12">DEC 2025</time>
-          <h3>2nd place, National Inter-School Hackathon</h3>
-          <p>Organized by Rəqəmsal Bacarıqlar.</p>
-        </li>
-      </ul>
-      <aside class="notebook" aria-label="Credentials and LinkedIn profile">
-        <h3>IBM credentials</h3>
+      <section aria-labelledby="honors-title">
+        <h3 class="recognition-label" id="honors-title">Competitions, honors &amp; speaking</h3>
+        <ul class="record">
+          <li>
+            <time class="kicker" datetime="2026-11">NOV 2026</time>
+            <h4>TechBrains 2026 speaker lineup</h4>
+            <p>Selected for the entrepreneurship track with “Build the Market Before You Build the Product,” a talk on customer discovery and market validation.</p>
+            <a href="https://www.linkedin.com/posts/naim-ahmad-868600356_activity-7528787368317890560-5U5y">Speaker announcement</a>
+          </li>
+          <li>
+            <time class="kicker" datetime="2026">2026</time>
+            <h4>2nd place, Robot Challenge China</h4>
+            <p>Represented Azerbaijan and placed second internationally in the Senior category.</p>
+            <div class="record-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601581976395776/">Result on LinkedIn</a></div>
+          </li>
+          <li>
+            <time class="kicker" datetime="2026-06">JUN 2026</time>
+            <h4>1st place, RobotChallenge Azerbaijan</h4>
+            <p>Freestyle category at the national robotics competition in Baku on June 13–14.</p>
+            <div class="record-links"><a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Honor/527400484/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">RobotChallenge certificate</a></div>
+          </li>
+          <li id="zekink-result">
+            <time class="kicker" datetime="2026-03">MAR 2026</time>
+            <h4>2nd place, <span lang="az">Sabahın alimləri</span></h4>
+            <p>ZekInk placed second in Computer Science at Azerbaijan’s 15th national Scientists of Tomorrow competition.</p>
+            <div class="record-links">
+              <a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Honor/527066848/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">Competition certificate</a>
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601131138908160/">ATV News feature</a>
+            </div>
+          </li>
+          <li>
+            <time class="kicker" datetime="2025-12">DEC 2025</time>
+            <h4>2nd place, National Inter-School Hackathon</h4>
+            <p>My team placed second with a project about mountain tourism in Azerbaijan. Organized by Rəqəmsal Bacarıqlar.</p>
+            <div class="record-links">
+              <a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Certifications/435479352/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">Hackathon certificate</a>
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7504599628806324224/">Result on LinkedIn</a>
+            </div>
+          </li>
+          <li>
+            <h4>2nd place, World Robotics Olympiad national final</h4>
+            <p>Presented the ZekInk smart pen project at the national final.</p>
+          </li>
+        </ul>
+      </section>
+      <aside class="notebook" aria-label="Certifications and LinkedIn profile">
+        <h3>Certifications</h3>
         <ul class="credential">
-          <li><a href="https://www.coursera.org/account/accomplishments/records/SUPLTRB4KNND">Cybersecurity Essentials</a><p>July 2025</p></li>
-          <li><a href="https://www.coursera.org/account/accomplishments/records/DCCF07CZ346H">Introduction to Cybersecurity Tools &amp; Cyberattacks</a><p>July 2025</p></li>
+          <li>
+            <a href="https://www.coursera.org/account/accomplishments/records/SUPLTRB4KNND">Cybersecurity Essentials</a>
+            <p>IBM · July 2025</p>
+            <div class="record-links"><a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Certifications/595909390/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">Certificate and digital badge on LinkedIn</a></div>
+          </li>
+          <li>
+            <a href="https://www.coursera.org/account/accomplishments/records/DCCF07CZ346H">Introduction to Cybersecurity Tools &amp; Cyberattacks</a>
+            <p>IBM · July 2025</p>
+            <div class="record-links"><a href="https://www.linkedin.com/in/naim-ahmad-868600356/overlay/Certifications/598215468/treasury/?profileId=ACoAAFi47NAB1MuSeARnX5EP2c2EGtFKbXJbP40">Certificate on LinkedIn</a></div>
+          </li>
+        </ul>
+        <h3 class="notes">Media</h3>
+        <ul class="credential">
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7504601811291607040/">ZekInk demonstration on İTV</a></li>
         </ul>
         <p class="notes"><a href="https://www.linkedin.com/in/naim-ahmad-868600356/">See my full LinkedIn profile</a></p>
       </aside>
