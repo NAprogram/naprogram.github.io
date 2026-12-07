@@ -207,6 +207,25 @@ dd { margin-top: .25rem; }
 .notebook h3 + ul li { padding-block: .7rem; border-top: 1px solid var(--line); }
 .notebook a { font-weight: 650; }
 .notebook .notes { margin-top: 1.1rem; }
+.gallery-group { margin-top: clamp(1.35rem, 3vw, 2rem); }
+.gallery-group h3 { font: 400 1.8rem/1.12 var(--serif); letter-spacing: -.045em; margin: 0 0 .8rem; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.gallery-card { min-width: 0; background: var(--white); border: 1px solid var(--line); border-radius: .65rem; }
+.gallery-card a { display: block; border-radius: .65rem .65rem 0 0; background: #edf0eb; padding: .55rem; }
+.gallery-card a:hover { background: #e1e8ff; }
+.gallery-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; height: auto; }
+.gallery-card figcaption { display: grid; gap: .15rem; padding: .65rem .85rem .8rem; }
+.gallery-card figcaption span { color: var(--muted); font-size: .88rem; }
+.gallery-viewer { width: min(63rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .85rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--white); color: var(--ink); }
+.gallery-viewer::backdrop { background: #161b2bdb; }
+.gallery-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .65rem; }
+.gallery-viewer h3 { margin: 0; font-size: 1rem; }
+.gallery-controls { display: flex; gap: .4rem; }
+.gallery-controls button { font: inherit; padding: .3rem .65rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--white); color: var(--blue-dark); cursor: pointer; }
+.gallery-controls button:focus-visible { outline: 2px solid var(--blue-dark); }
+.gallery-controls button:disabled { opacity: .5; cursor: default; }
+.gallery-enlarged { display: block; width: 100%; max-height: 70vh; object-fit: contain; background: #edf0eb; }
+.gallery-original { display: inline-block; margin-top: .5rem; color: var(--blue-dark); font-size: .9rem; }
 .contact { padding: clamp(1.45rem, 5vw, 3.5rem); display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 1.25rem; background: var(--blue); color: white; }
 .contact h2 { margin-bottom: .55rem; }
 .contact p { color: #f1f2ff; }
@@ -250,6 +269,7 @@ dd { margin-top: .25rem; }
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#recognition">Recognition</a></li>
+      <li><a href="#gallery">Gallery</a></li>
       <li><a class="network" href="https://www.linkedin.com/in/naim-ahmad-868600356/">LinkedIn</a></li>
     </ul>
   </nav>
@@ -461,6 +481,7 @@ dd { margin-top: .25rem; }
   <section class="section" id="recognition" aria-labelledby="recognition-title">
     <header class="section-head">
       <h2 id="recognition-title">Recognition</h2>
+      <p><a href="#certificates">Browse the certificate gallery</a></p>
     </header>
     <div class="recognition">
       <section aria-labelledby="honors-title">
@@ -531,6 +552,116 @@ dd { margin-top: .25rem; }
     </div>
   </section>
 
+  <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+    <h2 id="gallery-title">Gallery</h2>
+    <section class="gallery-group" aria-labelledby="certificates">
+      <h3 id="certificates">Certificates &amp; badges</h3>
+      <div class="gallery-grid">
+        <figure class="gallery-card" id="photo-robotchallenge-azerbaijan">
+          <a href="gallery-robotchallenge-azerbaijan.webp" aria-label="Enlarge RobotChallenge Azerbaijan">
+            <img src="gallery-robotchallenge-azerbaijan.webp" width="868" height="1280" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>RobotChallenge Azerbaijan</strong><span>1st place · Freestyle</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-scientists-of-tomorrow">
+          <a href="gallery-scientists-of-tomorrow.webp" aria-label="Enlarge Sabahın alimləri">
+            <img src="gallery-scientists-of-tomorrow.webp" width="1280" height="892" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Sabahın alimləri</strong><span>2nd place · Computer Science</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-hackathon-certificate">
+          <a href="gallery-hackathon-certificate.webp" aria-label="Enlarge National Inter-School Hackathon">
+            <img src="gallery-hackathon-certificate.webp" width="1280" height="886" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>National Inter-School Hackathon</strong><span>2nd place · Rəqəmsal Bacarıqlar</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-cybersecurity-essentials">
+          <a href="gallery-cybersecurity-essentials.webp" aria-label="Enlarge Cybersecurity Essentials">
+            <img src="gallery-cybersecurity-essentials.webp" width="1287" height="994" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Cybersecurity Essentials</strong><span>IBM certificate</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-cybersecurity-badge">
+          <a href="gallery-cybersecurity-badge.webp" aria-label="Enlarge Cybersecurity Essentials badge">
+            <img src="gallery-cybersecurity-badge.webp" width="399" height="399" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Cybersecurity Essentials badge</strong><span>IBM digital credential</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-cybersecurity-tools">
+          <a href="gallery-cybersecurity-tools.webp" aria-label="Enlarge Introduction to Cybersecurity Tools &amp; Cyberattacks">
+            <img src="gallery-cybersecurity-tools.webp" width="1287" height="994" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Introduction to Cybersecurity Tools &amp; Cyberattacks</strong><span>IBM course certificate</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="gallery-group" aria-labelledby="event-photos">
+      <h3 id="event-photos">Competition &amp; event photos</h3>
+      <div class="gallery-grid">
+        <figure class="gallery-card" id="photo-china-award">
+          <a href="gallery-china-award.webp" aria-label="Enlarge Robot Challenge China award">
+            <img src="gallery-china-award.webp" width="1080" height="1143" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Robot Challenge China award</strong><span>Naim with the Azerbaijani flag</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-china-venue">
+          <a href="gallery-china-venue.webp" aria-label="Enlarge Robot Challenge China venue">
+            <img src="gallery-china-venue.webp" width="1280" height="960" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Robot Challenge China venue</strong><span>The competition floor</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-zekink-prototype">
+          <a href="gallery-zekink-prototype.webp" aria-label="Enlarge ZekInk prototype">
+            <img src="gallery-zekink-prototype.webp" width="790" height="878" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>ZekInk prototype</strong><span>Smart pen presented at Robot Challenge China</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-hackathon-team">
+          <a href="gallery-hackathon-team.webp" aria-label="Enlarge National Inter-School Hackathon team">
+            <img src="gallery-hackathon-team.webp" width="1280" height="925" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>National Inter-School Hackathon team</strong><span>Team interview with second-place certificates</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-techbrains">
+          <a href="gallery-techbrains.webp" aria-label="Enlarge TechBrains 2026">
+            <img src="gallery-techbrains.webp" width="1280" height="1294" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>TechBrains 2026</strong><span>Speaker announcement</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-zekink-slide">
+          <a href="gallery-zekink-slide.webp" aria-label="Enlarge ZekInk presentation slide">
+            <img src="gallery-zekink-slide.webp" width="1080" height="724" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>ZekInk presentation slide</strong><span>From the Robot Challenge China post</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-china-city">
+          <a href="gallery-china-city.webp" aria-label="Enlarge In China for Robot Challenge">
+            <img src="gallery-china-city.webp" width="1280" height="960" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>In China for Robot Challenge</strong><span>Photo from the competition trip</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-great-wall-portrait">
+          <a href="gallery-great-wall-portrait.webp" aria-label="Enlarge At the Great Wall">
+            <img src="gallery-great-wall-portrait.webp" width="1280" height="960" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>At the Great Wall</strong><span>Photo from the competition trip</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-great-wall-view">
+          <a href="gallery-great-wall-view.webp" aria-label="Enlarge View from the Great Wall">
+            <img src="gallery-great-wall-view.webp" width="1280" height="960" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>View from the Great Wall</strong><span>Photo from the competition trip</span></figcaption>
+        </figure>
+        <figure class="gallery-card" id="photo-china-flight">
+          <a href="gallery-china-flight.webp" aria-label="Enlarge Flight to the competition">
+            <img src="gallery-china-flight.webp" width="800" height="1066" alt="" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Flight to the competition</strong><span>A view through the airplane window</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div>
       <h2 id="contact-title">Let’s connect</h2>
@@ -544,5 +675,58 @@ dd { margin-top: .25rem; }
   <p>Naim Ahmad · Baku, Azerbaijan</p>
   <p class="foot-links"><a href="https://github.com/NAprogram">GitHub</a><a href="#main">Back to top</a></p>
 </footer>
+<dialog class="gallery-viewer" aria-labelledby="image-title">
+  <div class="gallery-toolbar">
+    <h3 id="image-title"></h3>
+    <div class="gallery-controls">
+      <button type="button" data-step="-1">Previous</button>
+      <button type="button" data-step="1">Next</button>
+      <form method="dialog"><button autofocus>Close</button></form>
+    </div>
+  </div>
+  <img class="gallery-enlarged" alt="">
+  <a class="gallery-original">Open full-size image</a>
+</dialog>
+<script>
+  const gallery = document.querySelector('.gallery');
+  const viewer = document.querySelector('.gallery-viewer');
+  const galleryLinks = Array.from(gallery.querySelectorAll('.gallery-card a'));
+  const [previous, next] = viewer.querySelectorAll('[data-step]');
+  const title = viewer.querySelector('#image-title');
+  const enlarged = viewer.querySelector('.gallery-enlarged');
+  const original = viewer.querySelector('.gallery-original');
+  let currentImage = 0;
+  let opener;
+
+  function showGalleryImage(index) {
+    if (index < 0 || index >= galleryLinks.length) return;
+    currentImage = index;
+    const link = galleryLinks[index];
+    title.textContent = link.closest('figure').querySelector('strong').textContent;
+    enlarged.alt = title.textContent;
+    enlarged.src = link.href;
+    original.href = link.href;
+    previous.disabled = index === 0;
+    next.disabled = index === galleryLinks.length - 1;
+  }
+
+  gallery.addEventListener('click', (event) => {
+    const link = event.target.closest('.gallery-card a');
+    if (!link || !viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    opener = link;
+    showGalleryImage(galleryLinks.indexOf(link));
+    viewer.showModal();
+  });
+  previous.addEventListener('click', () => showGalleryImage(currentImage - 1));
+  next.addEventListener('click', () => showGalleryImage(currentImage + 1));
+  viewer.addEventListener('keydown', (event) => {
+    const direction = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+    if (!direction) return;
+    event.preventDefault();
+    showGalleryImage(currentImage + direction);
+  });
+  viewer.addEventListener('close', () => opener?.focus());
+</script>
 </body>
 </html>
